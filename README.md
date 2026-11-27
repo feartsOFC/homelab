@@ -40,8 +40,19 @@ servidor e um painel de telemetria feito do zero.
 | Infra | Pi-hole (DNS, curinga `*.home`), Caddy (proxy reverso, `tls internal`), Wake-on-LAN |
 | Monitoramento | Uptime Kuma, Beszel, Diun, avisos do host no Discord (temperatura, travas, backup, containers) |
 | Mídia | Jellyfin + Radarr/Sonarr/Prowlarr/Bazarr/qBittorrent |
-| Bots e apps | bots de Discord, plataforma de dados em Python + PostgreSQL + Grafana |
+| Bots e apps | bots de Discord, pedidos de torrent e de jogos (minerva-seerr), plataforma de dados em Python + PostgreSQL + Grafana |
 | Painel | página própria "Telemetria" em Python puro (sem framework), servida no `homepage.home` |
+
+## Projetos com código aberto
+Cada um tem README, guia de instalação (`docs/INSTALAR.md`) e licença MIT, e foi escrito para rodar fora daqui também.
+
+| Repositório | O que faz | Stack |
+|---|---|---|
+| [minerva-seerr](https://github.com/feartsOFC/minerva-seerr) | pedidos de jogos (estilo Overseerr) sobre o Minerva Archive: baixa só os arquivos escolhidos, DLCs do Xbox 360, entrega no PC | FastAPI, SQLite FTS5, HTMX, qBittorrent API |
+| [painel-telemetria](https://github.com/feartsOFC/painel-telemetria) | o painel do `homepage.home` e os scripts do host que o alimentam | Python stdlib, uma página HTML |
+| [wake-center](https://github.com/feartsOFC/wake-center) | liga/desliga os PCs pelo navegador e pela Siri | Flask, Wake-on-LAN, OpenSSH do Windows |
+| [pedidos-torrent](https://github.com/feartsOFC/pedidos-torrent) | bot de Discord para pedir torrents + worker que entrega no PC ou no Jellyfin | discord.py, qBittorrent API |
+| [xeon-watch](https://github.com/feartsOFC/xeon-watch) | preços das peças do próximo servidor, avisos no Discord | Python stdlib, API do Mercado Livre |
 
 ## Estudos de caso
 1. [O servidor que reiniciava sozinho toda semana](docs/casos/01-reboots-watchdog.md) — de "falta de luz" a watchdog de 60 s por travamento de disco
