@@ -48,12 +48,18 @@ Cada um tem README com prints, guia de instalação e licença MIT, e foi escrit
 
 | Repositório | O que faz | Stack |
 |---|---|---|
-| [minerva-seerr](https://github.com/feartsOFC/minerva-seerr) | pedidos de jogos (estilo Overseerr) sobre o Minerva Archive: baixa só os arquivos escolhidos, DLCs do Xbox 360, Xbox clássico no 360, aba do que roda no R36S (arcade, DOS, 30+ consoles), entrega no PC | FastAPI, SQLite FTS5, HTMX, qBittorrent API |
+| [minerva-seerr](https://github.com/feartsOFC/minerva-seerr) | pedidos de jogos (estilo Overseerr) sobre o Minerva Archive: baixa só os arquivos escolhidos, DLCs do Xbox 360, Xbox clássico no 360, aba do que roda no R36S (arcade, DOS, 30+ consoles), capas em caixa 3D com o disco girando (libretro, LaunchBox e IGDB, escolhidas por certeza), entrega no PC | FastAPI, SQLite FTS5, HTMX, qBittorrent API |
 | [painel-telemetria](https://github.com/feartsOFC/painel-telemetria) | o painel do `homepage.home` e os scripts do host que o alimentam; a pasta `estetica/` tem o CSS do estilo "telemetria" separado, com página de exemplo e guia | Python stdlib, uma página HTML |
 | [wake-center](https://github.com/feartsOFC/wake-center) | liga/desliga os PCs pelo navegador e pela Siri | Flask, Wake-on-LAN, OpenSSH do Windows |
 | [pedidos-torrent](https://github.com/feartsOFC/pedidos-torrent) | bot de Discord para pedir torrents + worker que entrega no PC ou no Jellyfin | discord.py, qBittorrent API |
 | [homelab-scripts](https://github.com/feartsOFC/homelab-scripts) | scripts do host: avisos no Discord (boot, trava, containers, backup, temperatura), backup para o PC Windows com WoL, teste de restauração, energia (SMC + Tarifa Branca), guarda da rede e diagnóstico automático pelo Claude Code | Python stdlib, bash, systemd, cron |
 | [xeon-watch](https://github.com/feartsOFC/xeon-watch) | preços das peças do próximo servidor, avisos no Discord | Python stdlib, API do Mercado Livre |
+
+| minerva-seerr: caixas 3D | wake-center |
+|---|---|
+| ![Caixas 3D do minerva-seerr](assets/minerva-caixa-3d.gif) | ![Wake Center no desktop](assets/wake-center-desktop.png) |
+
+![homelab-scripts: o que roda no host](assets/homelab-scripts-fluxo.png)
 
 ## Estudos de caso
 1. [O servidor que reiniciava sozinho toda semana](docs/casos/01-reboots-watchdog.md) — de "falta de luz" a watchdog de 60 s por travamento de disco
